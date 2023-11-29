@@ -1,1 +1,2 @@
-PoE power MAX : 240 W
+# EoE
+ - PoE power MAX : 240 W
